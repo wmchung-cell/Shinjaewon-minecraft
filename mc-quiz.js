@@ -70,7 +70,7 @@
 		try { if (document.exitPointerLock) document.exitPointerLock(); } catch (e) {}
 		ov = document.createElement("div"); ov.id = "mcq-ov";
 		ov.innerHTML =
-			'<div id="mcq-box"><div id="mcq-head"><span>2026학년도 2학년 6반 신재원의 영어 minecraft · 제작 퀴즈</span><small>맞혀야 제작할 수 있어요 · 맞힌 문제 ' + st.r + " / " + st.t + '</small></div>' +
+			'<div id="mcq-box"><div id="mcq-head"><span>2026학년도 2학년 8반 신재원의 영어 minecraft · 제작 퀴즈</span><small>맞혀야 제작할 수 있어요 · 맞힌 문제 ' + st.r + " / " + st.t + '</small></div>' +
 			'<div id="mcq-cat"></div><div id="mcq-q"></div><div id="mcq-opts"></div><div id="mcq-res"></div>' +
 			'<div id="mcq-foot"><span>1~' + ord.length + ' 키 또는 클릭 · Esc 취소</span><button id="mcq-close">확인 (Enter)</button></div></div>';
 		document.body.appendChild(ov);
